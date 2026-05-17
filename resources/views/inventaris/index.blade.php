@@ -7,8 +7,8 @@
     <div class="card-body">
         <div class="d-flex flex-column flex-md-row justify-content-between align-items-start align-items-md-center mb-3">
             <div>
-                <h1 class="h4 mb-1">Daftar Inventaris Laboratorium</h1>
-                <p class="text-muted mb-0">Kelola data perangkat komputer secara cepat dan modern.</p>
+                <h1 class="h4 mb-1">Daftar Inventaris Laboratorium PILKOM</h1>
+                <p class="text-muted mb-0">Kelola data perangkat komputer secara cepat dan modern dari indra</p>
             </div>
             <a href="{{ route('inventaris.create') }}" class="btn btn-primary mt-3 mt-md-0">Tambah Perangkat</a>
         </div>
